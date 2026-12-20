@@ -19,14 +19,6 @@ const CUSTOMER_SITES = {
         api: 'https://www.huyaapi.com/api.php/provide/vod',
         name: '虎牙资源',
     },
-    zuida: {
-        api: 'http://api.zuidapi.com/api.php/provide/vod',
-        name: '最大资源',
-    },
-    zuida_mirror: {
-        api: 'http://zuidazy.me/api.php/provide/vod',
-        name: '最大资源(镜像)',
-    },
     haohua: {
         api: 'https://hhzyapi.com/api.php/provide/vod',
         name: '豪华资源',
