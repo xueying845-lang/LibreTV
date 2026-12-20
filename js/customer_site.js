@@ -1,4 +1,28 @@
 const CUSTOMER_SITES = {
+    modu: {
+        api: 'https://www.mdzyapi.com/api.php/provide/vod',
+        name: '魔都资源',
+    },
+    modu_b: {
+        api: 'https://mdzyapi.com/api.php/provide/vod',
+        name: '魔都资源(b)',
+    },
+    modu_c: {
+        api: 'https://caiji.moduapi.cc/api.php/provide/vod',
+        name: '魔都资源(c)',
+    },
+    zy360: {
+        api: 'https://360zy.com/api.php/provide/vod',
+        name: '360资源',
+    },
+    zy360_mirror: {
+        api: 'https://360zyzz.com/api.php/provide/vod',
+        name: '360资源(镜像)',
+    },    
+    baidu: {
+        api: 'https://api.apibdzy.com/api.php/provide/vod',
+        name: '百度云资源',
+    },
     hongniu: {
         api: 'https://www.hongniuzy2.com/api.php/provide/vod',
         name: '红牛资源',
@@ -47,10 +71,6 @@ const CUSTOMER_SITES = {
         api: 'https://jyzyapi.com/provide/vod',
         name: '金鹰点播③',
     },
-    maotai: {
-        api: 'https://caiji.maotaizy.cc/api.php/provide/vod',
-        name: '茅台资源',
-    },
     maoyan: {
         api: 'https://api.maoyanapi.top/api.php/provide/vod',
         name: '猫眼资源',
@@ -67,37 +87,9 @@ const CUSTOMER_SITES = {
         api: 'https://iqiyizyapi.com/api.php/provide/vod',
         name: '爱奇艺资源',
     },
-    modu: {
-        api: 'https://www.mdzyapi.com/api.php/provide/vod',
-        name: '魔都资源',
-    },
-    modu_b: {
-        api: 'https://mdzyapi.com/api.php/provide/vod',
-        name: '魔都资源(b)',
-    },
-    modu_c: {
-        api: 'https://caiji.moduapi.cc/api.php/provide/vod',
-        name: '魔都资源(c)',
-    },
-    modu_anime: {
-        api: 'https://caiji.moduapi.cc/api.php/provide/vod/from/mdm3u8',
-        name: '魔都动漫',
-    },
-    zy360: {
-        api: 'https://360zy.com/api.php/provide/vod',
-        name: '360资源',
-    },
-    zy360_mirror: {
-        api: 'https://360zyzz.com/api.php/provide/vod',
-        name: '360资源(镜像)',
-    },
     uku: {
         api: 'https://api.ukuapi88.com/api.php/provide/vod',
         name: 'U酷影视',
-    },
-    baidu: {
-        api: 'https://api.apibdzy.com/api.php/provide/vod',
-        name: '百度云资源',
     },
     muji: {
         api: 'https://mujiziyuan00.com/api.php/provide/vod',
