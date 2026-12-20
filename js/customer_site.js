@@ -23,14 +23,6 @@ const CUSTOMER_SITES = {
         api: 'https://api.apibdzy.com/api.php/provide/vod',
         name: '百度云资源',
     },
-    liangzi: {
-        api: 'https://cj.lziapi.com/api.php/provide/vod',
-        name: '量子资源',
-    },
-    baofeng: {
-        api: 'https://bfzyapi.com/api.php/provide/vod',
-        name: '暴风资源',
-    },
     feifan: {
         api: 'https://api.ffzyapi.com/api.php/provide/vod',
         name: '非凡资源',
