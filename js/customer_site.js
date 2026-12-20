@@ -119,26 +119,6 @@ const CUSTOMER_SITES = {
         api: 'https://mujiziyuan.com/api.php/provide/vod',
         name: '母鸡资源(主站)',
     },
-    niuniu: {
-        api: 'https://api.niuniuzy.me/api.php/provide/vod',
-        name: '牛牛资源',
-    },
-    yaya: {
-        api: 'https://cj.yayazy.net/api.php/provide/vod',
-        name: '鸭鸭资源',
-    },
-    shandian: {
-        api: 'https://sdzyapi.com/api.php/provide/vod',
-        name: '闪电资源',
-    },
-    tianya: {
-        api: 'https://tyyszy.com/api.php/provide/vod',
-        name: '天涯资源',
-    },
-    tianya2: {
-        api: 'https://tyyszyapi.com/api.php/provide/vod',
-        name: '天涯资源②',
-    }
 };
 
 // 调用全局方法合并
