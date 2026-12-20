@@ -19,22 +19,6 @@ const CUSTOMER_SITES = {
         api: 'https://www.huyaapi.com/api.php/provide/vod',
         name: '虎牙资源',
     },
-    wujin: {
-        api: 'https://api.wujinapi.com/api.php/provide/vod',
-        name: '无尽资源',
-    },
-    wujin_mirror: {
-        api: 'https://api.wujinapi.me/api.php/provide/vod',
-        name: '无尽资源(镜像)',
-    },
-    wujin2: {
-        api: 'https://api.wujinapi.cc/api.php/provide/vod',
-        name: '无尽资源②',
-    },
-    wujin3: {
-        api: 'https://api.wujinapi.net/api.php/provide/vod',
-        name: '无尽资源③',
-    },
     zuida: {
         api: 'http://api.zuidapi.com/api.php/provide/vod',
         name: '最大资源',
