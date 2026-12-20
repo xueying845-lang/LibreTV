@@ -23,6 +23,38 @@ const CUSTOMER_SITES = {
         api: 'https://api.apibdzy.com/api.php/provide/vod',
         name: '百度云资源',
     },
+    liangzi: {
+        api: 'https://cj.lziapi.com/api.php/provide/vod',
+        name: '量子资源',
+    },
+    baofeng: {
+        api: 'https://bfzyapi.com/api.php/provide/vod',
+        name: '暴风资源',
+    },
+    feifan: {
+        api: 'https://api.ffzyapi.com/api.php/provide/vod',
+        name: '非凡资源',
+    },
+    feifan2: {
+        api: 'https://ffzy5.tv/api.php/provide/vod',
+        name: '非凡资源②',
+    },
+    guangsu: {
+        api: 'https://api.guangsuapi.com/api.php/provide/vod',
+        name: '光速资源',
+    },
+    guangsu_hls: {
+        api: 'http://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8',
+        name: '光速资源(hls)',
+    },
+    youzhi: {
+        api: 'https://api.yyzy-tv.vip/inc/apijson.php',
+        name: '优质资源',
+    },
+    gaoqing: {
+        api: 'https://api.yzzy-api.com/inc/apijson.php',
+        name: '高清线路',
+    },
     hongniu: {
         api: 'https://www.hongniuzy2.com/api.php/provide/vod',
         name: '红牛资源',
@@ -47,14 +79,6 @@ const CUSTOMER_SITES = {
         api: 'https://hhzyapi.com/api.php/provide/vod',
         name: '豪华资源',
     },
-    guangsu: {
-        api: 'https://api.guangsuapi.com/api.php/provide/vod',
-        name: '光速资源',
-    },
-    guangsu_hls: {
-        api: 'http://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8',
-        name: '光速资源(hls)',
-    },
     jinying: {
         api: 'https://jyzyapi.com/provide/vod/from/jinyingyun/at/json',
         name: '金鹰点播',
@@ -74,14 +98,6 @@ const CUSTOMER_SITES = {
     maoyan: {
         api: 'https://api.maoyanapi.top/api.php/provide/vod',
         name: '猫眼资源',
-    },
-    feifan: {
-        api: 'https://api.ffzyapi.com/api.php/provide/vod',
-        name: '非凡资源',
-    },
-    feifan2: {
-        api: 'https://ffzy5.tv/api.php/provide/vod',
-        name: '非凡资源②',
     },
     iqiyi: {
         api: 'https://iqiyizyapi.com/api.php/provide/vod',
